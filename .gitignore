@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-electron
+.vite
+.DS_Store
+coverage
+*.log
+apps/desktop/out
+native/macos-helper/.build

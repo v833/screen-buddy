@@ -1,0 +1,4 @@
+Source: Live2D official Cubism Web Samples
+Model: Haru
+Repository: https://github.com/Live2D/CubismWebSamples
+License note: official sample model; see Live2D Free Material License referenced by the sample materials and pixi-live2d-display documentation.
